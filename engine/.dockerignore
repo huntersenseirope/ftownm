@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.env
+.git
+.gitignore
+**/__pycache__
+**/.pytest_cache
+**/*.pyc
+frontend/node_modules
+frontend/dist
+
